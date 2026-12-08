@@ -1,6 +1,6 @@
 # My Tools Dashboard
 
-141 AI tools — Skills ⚡, MCPs 🔌, and Git Repos 🗃️ — curated for Claude Code and Cowork workflows.  
+166 AI tools — Skills ⚡, MCPs 🔌, and Git Repos 🗃️ — curated for Claude Code and Cowork workflows.  
 💳 = paid / subscription required · ⚠️ = grey-area or broken, use with caution
 
 > **For AI agents:** the source of truth is [`tools.json`](tools.json). Read [`CLAUDE.md`](CLAUDE.md) for how to search and add tools. This README is generated — do not edit by hand.
@@ -13,42 +13,45 @@
 
 *"I want to…" → the tools for it.*
 
-- **Make a launch / release video for my app** → [brag](#t78) · [stageshow](#t98) · [motionmaxxing](#t138) · [WhatShips](#t121)
+- **Make a launch / release video for my app** → [brag](#t78) · [stageshow](#t98) · [motionmaxxing](#t138) · [WhatShips](#t121) · [lemo-opuscar](#t150)
 - **Turn a product or footage into video ads** → [Arcads Claude Code](#t50) · [MoneyPrinterTurbo](#t49) · [Pixelle-Video](#t59)
 - **Generate short-form videos (TikTok, Reels, Shorts) from a topic** → [MoneyPrinterTurbo](#t49) · [Pixelle-Video](#t59) · [Open Higgsfield](#t80)
-- **Generate AI images or video on my own machine** → [Open Higgsfield](#t80) · [OmniChar Studio](#t74) · [Pixelle-Video](#t59)
+- **Generate AI images or video on my own machine** → [Open Higgsfield](#t80) · [OmniChar Studio](#t74) · [Pixelle-Video](#t59) · [Open Vision Banana](#t162)
 - **Edit video with AI** → [Palmier Pro](#t66) 💳 · [JoyAI-Video-Edit](#t123) · [motionmaxxing](#t138)
 - **Let Claude watch / analyze a video or screen recording** → [claude-video](#t23) · [claude-real-video](#t44) · [claude-watch](#t24)
 - **Schedule and automate social media posts** → [Postiz](#t114) · [Instagram Agent Skill](#t124) · [Kevs-IOS-Agents](#t71) ⚠️
 - **Spy on competitors' marketing and launches** → [Reverse Engineer Marketing](#t134) · [WhatShips](#t121) · [Agent Reach](#t51)
-- **SEO, ad data and site analytics** → [openSEO](#t75) 💳 · [Windsor.ai](#t20) · [PostHog MCP](#t73) · [Orion](#t141) 💳
+- **SEO, ad data and site analytics** → [openSEO](#t75) 💳 · [Windsor.ai](#t20) · [PostHog MCP](#t73) · [Orion](#t141) 💳 · [OpenAEO](#t146) · [ASO Skills](#t153)
 - **Write marketing copy / avoid AI-sounding writing** → [Marketing Skills](#t11) · [Stop-Slop](#t12)
 - **Make UI look designed, not AI-generated** → [unslop](#t99) · [Hallmark](#t112) · [Taste Skill](#t5) · [Impeccable v4.0](#t13) · [better-ui](#t53) · [UI/UX Pro Max](#t3) · [Front-end Design](#t40)
-- **Find UI components and design inspiration** → [21st.dev Magic](#t16) · [21st.dev](#t119) · [Uiverse](#t45) · [ThreeUI](#t64) 💳 · [Ponytail](#t8) · [Awesome Claude Design](#t21) · [Supahero](#t120) · [Mobbin MCP](#t25) 💳 · [Refero MCP](#t47) 💳 · [MagicPath](#t90) 💳 · [UI Builder](#t96)
+- **Find UI components and design inspiration** → [21st.dev Magic](#t16) · [21st.dev](#t119) · [Uiverse](#t45) · [ThreeUI](#t64) 💳 · [Ponytail](#t8) · [Awesome Claude Design](#t21) · [Supahero](#t120) · [Mobbin MCP](#t25) 💳 · [Refero MCP](#t47) 💳 · [MagicPath](#t90) 💳 · [UI Builder](#t96) · [Astryx (Meta)](#t166) · [Material 3 Expressive Skill](#t148)
 - **Add web animation and motion** → [GSAP Skills (official)](#t9) · [GSAP Master MCP](#t19) · [Motion.dev](#t122) · [Emil Kowalski](#t4) · [emilkowalski/skills (full)](#t100) · [apple-design](#t58) · [Rive MCP](#t89)
 - **Typography, colors, layout and accessibility** → [better-typography](#t54) · [better-colors](#t55) · [better-layout](#t57) · [better-accessibility](#t56)
 - **Animated icons and logos** → [Kubai Icons](#t128) · [logo-design-skill](#t93)
 - **Product demo visuals and spec drawings** → [stageshow](#t98) · [dimensional-drawing](#t88)
-- **3D, scroll worlds and 3D scans** → [Spline 3D Integration](#t10) · [Scroll-World](#t46) 💳 · [3d-model-anything](#t110)
+- **3D, scroll worlds and 3D scans** → [Spline 3D Integration](#t10) · [Scroll-World](#t46) 💳 · [3d-model-anything](#t110) · [Sculta](#t145) · [Depth Pro 2 (Apple)](#t163)
 - **Generative art and hand-drawn animation (p5.js)** → [ClaudeAnimationBase](#t125) · [p5.brush](#t135)
 - **Charts and infographics** → [AntV Infographic](#t6) · [Graphify](#t7)
 - **Review, clean up and improve code** → [Code Review (Addy)](#t32) · [Code Simplifier](#t31) · [shadcn/improve](#t63) · [Feature Dev](#t30) · [Elephant-Goldfish Model](#t104)
 - **Understand or untangle a codebase** → [floorplan](#t103) · [Caldo Skills](#t140) · [TypeScript LSP](#t34) · [shadcn/improve](#t63)
 - **Test a web app** → [Playwright / Webapp Testing](#t33)
-- **Get up-to-date library docs** → [Context7](#t36)
+- **Get up-to-date library docs** → [Context7](#t36) · [Modern Web Guidance (Google Chrome)](#t164)
 - **A better agent workflow / methodology** → [Superpowers](#t27) · [G-stack](#t28) · [gstack](#t62) · [Karpathy Skills](#t29) · [paul-graham-skills](#t109) · [Context Engineering](#t2)
-- **Give agents memory, RAG or file search** → [memvid](#t107) · [LEANN](#t108) · [GBrain](#t61) · [DigUp](#t92)
+- **Give agents memory, RAG or file search** → [memvid](#t107) · [LEANN](#t108) · [GBrain](#t61) · [DigUp](#t92) · [mcpfs (OpenAI)](#t144)
 - **Automate a browser / scrape the web** → [HeadlessX](#t76) · [browsentic](#t111) · [ego lite](#t48) · [Agent Reach](#t51) · [jev-browser-skill](#t68) 💳 · [jev-ultrafast](#t69) 💳
-- **Let AI control my desktop or phone** → [agent-desktop](#t126) · [Pinky](#t129) · [UI-TARS Desktop](#t130) · [Kevs-IOS-Agents](#t71) ⚠️
-- **Voice: speech-to-text, text-to-speech, audio** → [EG2 Transcribe](#t133) · [FluidVoice](#t97) · [TinyTTS](#t82) · [Sophon-Realtime](#t132) · [earshot](#t106)
+- **Let AI control my desktop or phone** → [agent-desktop](#t126) · [Pinky](#t129) · [UI-TARS Desktop](#t130) · [Kevs-IOS-Agents](#t71) ⚠️ · [It](#t147)
+- **Voice: speech-to-text, text-to-speech, audio** → [EG2 Transcribe](#t133) · [FluidVoice](#t97) · [TinyTTS](#t82) · [Sophon-Realtime](#t132) · [earshot](#t106) · [Flux TTS (Deepgram)](#t149) 💳 · [ZONOS3-Mini](#t161)
 - **Run or fine-tune LLMs locally** → [MiniCPM](#t72) · [swarmLLM](#t83) · [Unsloth](#t113) · [Kev](#t85) · [Laya](#t70)
 - **Use multiple models / route between them** → [LLM Council](#t1) · [CLIProxyAPI](#t26) ⚠️ · [DeepSeek Harness](#t79)
 - **Deploy and self-host (apps, email)** → [Coolify](#t105) · [Cloud Mail](#t139)
 - **Security: vet skills, reverse-engineer, protect code** → [Repello SkillCheck](#t22) · [Security Guidance](#t39) · [ghidra-mcp](#t101) · [BLA](#t102) · [ClearCam](#t127)
 - **Study AI system prompts (grey-area)** → [system_prompts_leaks](#t116) ⚠️ · [CL4R1T4S](#t117) ⚠️
-- **Build games** → [GameDev Resources](#t115) · [Genex Desktop](#t137) · [MengTo Skills](#t65)
-- **iOS / Android / car app dev** → [simslim](#t94) · [AndroidAutoMaker](#t136)
-- **Find more skills and tool collections** → [find-skill](#t14) · [Awesome Agent Skills](#t42) · [Awesome Claude Design](#t21) · [Skillry](#t118) 💳 · [Caldo Skills](#t140)
+- **Build games** → [GameDev Resources](#t115) · [Genex Desktop](#t137) · [MengTo Skills](#t65) · [OpenGame](#t158)
+- **iOS / Android / car app dev** → [simslim](#t94) · [AndroidAutoMaker](#t136) · [Code with Beto Skills](#t151) · [Swift iOS Skills](#t152) · [App Store Preflight](#t154) · [SwiftUI Pro](#t155) · [Expo Skills (official)](#t156) · [Android Skills (official)](#t157) · [fastlane](#t160)
+- **Launch on the App Store / Play Store (ASO, review, release)** → [ASO Skills](#t153) · [App Store Preflight](#t154) · [fastlane](#t160) · [brag](#t78) · [lemo-opuscar](#t150)
+- **Get recommended by ChatGPT / AI search (AEO)** → [OpenAEO](#t146) · [openSEO](#t75) 💳
+- **Read PDFs and scans (OCR) locally** → [OCRia-nano-1 (LiteParse)](#t159)
+- **Find more skills and tool collections** → [find-skill](#t14) · [Awesome Agent Skills](#t42) · [Awesome Claude Design](#t21) · [Skillry](#t118) 💳 · [Caldo Skills](#t140) · [SkillOpt (Microsoft)](#t165)
 - **Set up and tune Claude Code / Cowork** → [Claude Code Setup (Official)](#t52) · [Claude.md Management](#t38) · [Skill Creator (Anthropic)](#t37) · [ribbon](#t91) · [Herdr](#t87) · [Caveman](#t41) · [Claude for Small Business](#t67) · [last30days](#t15)
 - **Predict scenarios / decision models** → [MiroFish](#t86) · [jev-trade](#t81) ⚠️ · [Laya](#t70) · [Kev](#t85)
 - **Get interviewed to extract what I know** → [Grill Me](#t43)
@@ -202,6 +205,31 @@
 | 139 | [Cloud Mail](#t139) | 🗃️ | Infrastructure | Cloudflare-based self-hosted email service — send/receive with attachments, RBAC, Workers AI for OTP recognit… |
 | 140 | [Caldo Skills](#t140) | ⚡ | Dev Tools | Caldo plugin marketplace for Claude Code — includes untangle-codebase skill that maps and cleans up messy cod… |
 | 141 | [Orion](#t141) 💳 | 🗃️ | Marketing | SaaS — predicts where each visitor looked from session replays with no webcam, scores every visit for frictio… |
+| 142 | [cpui](#t142) | 🗃️ | Dev Tools | Build native desktop apps in Rust, rendered entirely on the CPU (no GPU needed). Immediate-mode GUI framework… |
+| 143 | [Cheip OS](#t143) | 🗃️ | Utility | Recycle your old phone — a Rust OS on mainline Linux + postmarketOS for phones and tablets that stopped getti… |
+| 144 | [mcpfs (OpenAI)](#t144) | 🔌 | Dev Tools | Official OpenAI MCP filesystem tools written in Rust — gives agents file read/write/search over MCP. Apache-2… |
+| 145 | [Sculta](#t145) | 🔌 | Design & Animation | 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep/CAD modeling engine, CLI and MCP… |
+| 146 | [OpenAEO](#t146) | ⚡ | Marketing | Get your product recommended by ChatGPT, Claude, Gemini, Perplexity & Google AI. Skill runs a full AEO audit… |
+| 147 | [It](#t147) | 🗃️ | Dev Tools | Lets an AI agent (Claude Code, Codex, OpenCode) put a live, interactive page on any screen you own and brings… |
+| 148 | [Material 3 Expressive Skill](#t148) | ⚡ | Design & Animation | Agent skill for designing, building and reviewing UIs with Material 3 Expressive across Android (Compose), Fl… |
+| 149 | [Flux TTS (Deepgram)](#t149) 💳 | 🗃️ | AI & LLM | Paid API — Deepgram's conversation-native text-to-speech for real-time voice agents. Keeps tone/pacing across… |
+| 150 | [lemo-opuscar](#t150) | ⚡ | Video Analysis | Claude Code skill for short films with NO video model — 51 film styles, each a style prompt + a demo film mad… |
+| 151 | [Code with Beto Skills](#t151) | ⚡ | Mobile Dev | Agent skills and plugins to help mobile devs ship better React Native / Expo apps faster. MIT, 160 ⭐ |
+| 152 | [Swift iOS Skills](#t152) | ⚡ | Mobile Dev | 86 agent skills for iOS 26+ with Swift 6.3 — Liquid Glass, Foundation Models, StoreKit 2, SwiftData, concurre… |
+| 153 | [ASO Skills](#t153) | ⚡ | Marketing | App Store Optimization skills — keyword research, metadata optimization, competitor analysis and app growth f… |
+| 154 | [App Store Preflight](#t154) | ⚡ | Mobile Dev | Scans iOS/macOS projects for App Store rejection patterns before you submit. MIT, 1.4k ⭐ |
+| 155 | [SwiftUI Pro](#t155) | ⚡ | Mobile Dev | Paul Hudson's (Hacking with Swift) SwiftUI skill — targets the mistakes LLMs actually make: deprecated API, V… |
+| 156 | [Expo Skills (official)](#t156) | ⚡ | Mobile Dev | Official Expo agent skills for Expo projects and EAS (build, submit, update). MIT, 4.2k ⭐ |
+| 157 | [Android Skills (official)](#t157) | ⚡ | Mobile Dev | Google's official Android agent skills — Compose, navigation, CameraX, Wear, XR, TV, cars, Play, performance,… |
+| 158 | [OpenGame](#t158) | 🗃️ | Dev Tools | "Unity & Unreal for AI agents" — turns Claude Code, Codex, DeepSeek etc. into a game studio with 100+ viral g… |
+| 159 | [OCRia-nano-1 (LiteParse)](#t159) | 🗃️ | AI & LLM | LlamaIndex's 8.1M-param open-weights OCR model — fast document parsing (text, tables, layout) on your CPU, ~4… |
+| 160 | [fastlane](#t160) | 🗃️ | Mobile Dev | The classic tool to automate building and releasing iOS and Android apps — screenshots, code signing, TestFli… |
+| 161 | [ZONOS3-Mini](#t161) | 🗃️ | AI & LLM | Zyphra's compact zero-shot voice-cloning TTS — real-time and on-device (MLX/GGML), strong voice control. MIT,… |
+| 162 | [Open Vision Banana](#t162) | 🗃️ | AI & LLM | Open recipe for turning pretrained image-to-image generators into unified models for visual perception, gener… |
+| 163 | [Depth Pro 2 (Apple)](#t163) | 🗃️ | AI & LLM | Apple research model — sharp, temporally consistent metric depth from a single image or video. Useful for 3D/… |
+| 164 | [Modern Web Guidance (Google Chrome)](#t164) | ⚡ | Engineering | Official Google Chrome guidance that keeps your coding agent up to date with the latest web platform best pra… |
+| 165 | [SkillOpt (Microsoft)](#t165) | 🗃️ | AI & LLM | Microsoft text-space optimizer that trains reusable natural-language skills for agents — edits a skill from r… |
+| 166 | [Astryx (Meta)](#t166) | 🗃️ | Design & Animation | Meta's open-source design system — fully customizable and agent-ready components. MIT, 14.5k ⭐ |
 
 ---
 
@@ -540,6 +568,91 @@ pip install sophon-realtime && sophon-realtime serve
 ```
 
 `#voice #full-duplex #realtime #speech #tts #stt #llm #open-source`
+
+<a id="t149"></a>
+#### #149 · Flux TTS (Deepgram) 💳 — 🗃️ Git Repo
+
+💳 Paid API — Deepgram's conversation-native text-to-speech for real-time voice agents. Keeps tone/pacing across turns, native barge-in handling, ~80ms to first audio. WebSocket /v2/speak, works with Pipecat; cloud or self-hosted
+
+🔗 https://developers.deepgram.com/docs/flux-tts/overview  
+
+```bash
+# API — get a key at https://deepgram.com
+# Quickstart: https://developers.deepgram.com/docs/flux-tts/quickstart
+```
+
+`#tts #voice #voice-agent #realtime #deepgram #api #paid`
+
+<a id="t159"></a>
+#### #159 · OCRia-nano-1 (LiteParse) — 🗃️ Git Repo
+
+LlamaIndex's 8.1M-param open-weights OCR model — fast document parsing (text, tables, layout) on your CPU, ~426ms/page, multilingual incl. RTL/Arabic. Outputs Markdown/JSON via the open-source LiteParse parser
+
+🔗 https://github.com/run-llama/liteparse  
+
+```bash
+pip install liteparse
+lit models pull ocria-nano
+lit parse doc.pdf --format markdown
+```
+
+`#ocr #pdf #document-parsing #local #cpu #llamaindex #tables`
+
+<a id="t161"></a>
+#### #161 · ZONOS3-Mini — 🗃️ Git Repo
+
+Zyphra's compact zero-shot voice-cloning TTS — real-time and on-device (MLX/GGML), strong voice control. MIT, 409 ⭐
+
+🔗 https://github.com/zyphra/zonos3-mini  
+
+```bash
+git clone https://github.com/Zyphra/ZONOS3-Mini
+# See repo README for setup
+```
+
+`#tts #voice-cloning #on-device #local #mlx #voice`
+
+<a id="t162"></a>
+#### #162 · Open Vision Banana — 🗃️ Git Repo
+
+Open recipe for turning pretrained image-to-image generators into unified models for visual perception, generation and editing. Research code, 78 ⭐
+
+🔗 https://github.com/OpenVisionBanana/OpenVisionBanana  
+
+```bash
+git clone https://github.com/OpenVisionBanana/OpenVisionBanana
+# See repo README for setup
+```
+
+`#image #image-editing #ai-generation #vision #research`
+
+<a id="t163"></a>
+#### #163 · Depth Pro 2 (Apple) — 🗃️ Git Repo
+
+Apple research model — sharp, temporally consistent metric depth from a single image or video. Useful for 3D/VFX. 147 ⭐ (Apple sample-code license)
+
+🔗 https://github.com/apple-aiml-research/ml-depth-pro-2  
+
+```bash
+git clone https://github.com/apple-aiml-research/ml-depth-pro-2
+# See repo README for setup
+```
+
+`#depth-estimation #3d #video #apple #vision #research`
+
+<a id="t165"></a>
+#### #165 · SkillOpt (Microsoft) — 🗃️ Git Repo
+
+Microsoft text-space optimizer that trains reusable natural-language skills for agents — edits a skill from run trajectories, keeps changes only if validation improves, outputs a deployable best_skill.md. MIT, 19k ⭐
+
+🔗 https://github.com/microsoft/skillopt  
+
+```bash
+git clone https://github.com/microsoft/SkillOpt
+# See repo README for setup
+```
+
+`#skill #optimization #agent #self-improving #microsoft`
 
 ### Design & Animation
 
@@ -1186,6 +1299,48 @@ git clone https://github.com/Tejashmakwana/motionmaxxing ~/.claude/skills/motion
 
 `#motion-graphics #animation #skill #video #gsap #claude-code #design`
 
+<a id="t145"></a>
+#### #145 · Sculta — 🔌 MCP
+
+1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep/CAD modeling engine, CLI and MCP server. Exports glTF, STEP, 3MF. GPL-3.0, 12.3k ⭐
+
+🔗 https://github.com/wrong-nebula/sculta  
+
+```bash
+git clone https://github.com/wrong-nebula/sculta
+# See repo README for setup
+```
+
+`#3d #cad #blender #mcp #rust #gltf #step #agent`
+
+<a id="t148"></a>
+#### #148 · Material 3 Expressive Skill — ⚡ Skill
+
+Agent skill for designing, building and reviewing UIs with Material 3 Expressive across Android (Compose), Flutter, Web — theming, motion, adaptive layouts, accessibility. MIT, 45 ⭐
+
+🔗 https://github.com/asimawdah/material-expressive-skill  
+
+```bash
+npx skills add asimawdah/material-expressive-skill
+```
+
+`#material-design #android #flutter #jetpack-compose #design #skill #accessibility`
+
+<a id="t166"></a>
+#### #166 · Astryx (Meta) — 🗃️ Git Repo
+
+Meta's open-source design system — fully customizable and agent-ready components. MIT, 14.5k ⭐
+
+🔗 https://github.com/meta/astryx  
+
+```bash
+git clone https://github.com/meta/astryx
+# See repo README for setup
+# Docs: http://astryx.atmeta.com
+```
+
+`#design-system #components #ui #react #meta #agent-ready`
+
 ### Video Analysis
 
 <a id="t23"></a>
@@ -1328,6 +1483,19 @@ git clone https://github.com/jd-opensource/JoyAI-Video-Edit
 ```
 
 `#video #realtime #streaming #editing #huggingface #text-to-edit`
+
+<a id="t150"></a>
+#### #150 · lemo-opuscar — ⚡ Skill
+
+Claude Code skill for short films with NO video model — 51 film styles, each a style prompt + a demo film made entirely in code (canvas/Three.js/ffmpeg) by Claude Opus 5.5, plus directing guides. Great for launch/promo videos. MIT, 4.6k ⭐
+
+🔗 https://github.com/lemomo-ai/lemo-opuscar  
+
+```bash
+npx skills add lemomo-ai/lemo-opuscar
+```
+
+`#video #short-film #motion-graphics #threejs #ffmpeg #claude-code #skill #launch`
 
 ### Marketing
 
@@ -1474,6 +1642,34 @@ claude mcp add reverse-engineer-marketing -- npx -y reverse-engineer-marketing m
 ```
 
 `#analytics #ux #heatmap #gaze #session-replay #friction #saas #paid`
+
+<a id="t146"></a>
+#### #146 · OpenAEO — ⚡ Skill
+
+Get your product recommended by ChatGPT, Claude, Gemini, Perplexity & Google AI. Skill runs a full AEO audit — builds buyer questions, scores mentions vs competitors, checks AI crawler access, then a ranked fix list + drafts pages. Plus a free AEO knowledge base. No API keys. MIT, 628 ⭐ (by Jam)
+
+🔗 https://github.com/wespreadjam/openaeo  
+
+```bash
+/plugin marketplace add wespreadjam/openaeo
+/plugin install openaeo@jam
+# Then: "run an OpenAEO audit for example.com"
+```
+
+`#aeo #geo #seo #ai-search #marketing #audit #competitor #free`
+
+<a id="t153"></a>
+#### #153 · ASO Skills — ⚡ Skill
+
+App Store Optimization skills — keyword research, metadata optimization, competitor analysis and app growth for indie devs. Works with Claude Code/Cursor. MIT, 2.2k ⭐ (by Appeeky)
+
+🔗 https://github.com/appeeky/aso-skills  
+
+```bash
+npx skills add appeeky/aso-skills
+```
+
+`#aso #app-store #marketing #keywords #mobile #growth #skill`
 
 ### Engineering
 
@@ -1663,6 +1859,21 @@ git clone https://github.com/bytedance/UI-TARS-desktop
 ```
 
 `#agent #multimodal #bytedance #computer-use #desktop #ai-stack #gui`
+
+<a id="t164"></a>
+#### #164 · Modern Web Guidance (Google Chrome) — ⚡ Skill
+
+Official Google Chrome guidance that keeps your coding agent up to date with the latest web platform best practices. Apache-2.0, 21.5k ⭐
+
+🔗 https://github.com/googlechrome/modern-web-guidance  
+
+```bash
+git clone https://github.com/GoogleChrome/modern-web-guidance
+# See repo README for setup
+# Docs: https://goo.gle/modern-web-guidance
+```
+
+`#web #best-practice #frontend #chrome #google #official`
 
 ### Dev Tools
 
@@ -1955,6 +2166,160 @@ Caldo plugin marketplace for Claude Code — includes untangle-codebase skill th
 
 `#skill #codebase #agent #plugin #marketplace #refactor #claude-code`
 
+<a id="t142"></a>
+#### #142 · cpui — 🗃️ Git Repo
+
+Build native desktop apps in Rust, rendered entirely on the CPU (no GPU needed). Immediate-mode GUI framework with built-in icons. Apache-2.0, 363 ⭐
+
+🔗 https://github.com/DEEIX-AI/cpui  
+
+```bash
+git clone https://github.com/DEEIX-AI/cpui
+# See repo README for setup
+```
+
+`#rust #gui #desktop #framework #ui #cpu #immediate-mode`
+
+<a id="t144"></a>
+#### #144 · mcpfs (OpenAI) — 🔌 MCP
+
+Official OpenAI MCP filesystem tools written in Rust — gives agents file read/write/search over MCP. Apache-2.0, new (33 ⭐)
+
+🔗 https://github.com/openai/mcpfs  
+
+```bash
+git clone https://github.com/openai/mcpfs
+# See repo README for setup
+```
+
+`#mcp #filesystem #files #rust #openai #official`
+
+<a id="t147"></a>
+#### #147 · It — 🗃️ Git Repo
+
+Lets an AI agent (Claude Code, Codex, OpenCode) put a live, interactive page on any screen you own and brings what you do on it back into the conversation — human-in-the-loop agent UI, local-first. 182 ⭐
+
+🔗 https://github.com/Aaryan-Kapoor/it  
+
+```bash
+git clone https://github.com/Aaryan-Kapoor/it
+# See repo README for setup
+# Site: https://itcan.do
+```
+
+`#agent-ui #human-in-the-loop #claude-code #codex #local #interactive`
+
+<a id="t158"></a>
+#### #158 · OpenGame — 🗃️ Git Repo
+
+"Unity & Unreal for AI agents" — turns Claude Code, Codex, DeepSeek etc. into a game studio with 100+ viral games to remix. Publish 3D & mini-games to TikTok, WeChat, Telegram, itch.io. Apache-2.0, 307 ⭐
+
+🔗 https://github.com/nexu-io/opengame  
+
+```bash
+git clone https://github.com/nexu-io/opengame
+# See repo README for setup
+```
+
+`#gamedev #mini-games #threejs #claude-code #mcp #agent`
+
+### Mobile Dev
+
+<a id="t151"></a>
+#### #151 · Code with Beto Skills — ⚡ Skill
+
+Agent skills and plugins to help mobile devs ship better React Native / Expo apps faster. MIT, 160 ⭐
+
+🔗 https://github.com/code-with-beto/skills  
+
+```bash
+npx skills add code-with-beto/skills
+```
+
+`#expo #react-native #mobile #skill`
+
+<a id="t152"></a>
+#### #152 · Swift iOS Skills — ⚡ Skill
+
+86 agent skills for iOS 26+ with Swift 6.3 — Liquid Glass, Foundation Models, StoreKit 2, SwiftData, concurrency. No deprecated patterns. 1.3k ⭐
+
+🔗 https://github.com/dpearson2699/swift-ios-skills  
+
+```bash
+npx skills add dpearson2699/swift-ios-skills --all
+```
+
+`#ios #swift #swiftui #apple #mobile #skill`
+
+<a id="t154"></a>
+#### #154 · App Store Preflight — ⚡ Skill
+
+Scans iOS/macOS projects for App Store rejection patterns before you submit. MIT, 1.4k ⭐
+
+🔗 https://github.com/truongduy2611/app-store-preflight-skills  
+
+```bash
+npx skills add truongduy2611/app-store-preflight-skills
+```
+
+`#ios #macos #app-store #review #submission #skill`
+
+<a id="t155"></a>
+#### #155 · SwiftUI Pro — ⚡ Skill
+
+Paul Hudson's (Hacking with Swift) SwiftUI skill — targets the mistakes LLMs actually make: deprecated API, VoiceOver, performance, navigation, state. iOS 26+. Also SwiftData/Concurrency/Testing Pro siblings. MIT, 6.6k ⭐
+
+🔗 https://github.com/twostraws/swiftui-agent-skill  
+
+```bash
+/plugin marketplace add twostraws/SwiftUI-Agent-Skill
+/plugin install swiftui-pro@swiftui-agent-skill
+```
+
+`#swiftui #ios #swift #apple #accessibility #skill`
+
+<a id="t156"></a>
+#### #156 · Expo Skills (official) — ⚡ Skill
+
+Official Expo agent skills for Expo projects and EAS (build, submit, update). MIT, 4.2k ⭐
+
+🔗 https://github.com/expo/skills  
+
+```bash
+npx skills add expo/skills
+```
+
+`#expo #react-native #eas #mobile #official #skill`
+
+<a id="t157"></a>
+#### #157 · Android Skills (official) — ⚡ Skill
+
+Google's official Android agent skills — Compose, navigation, CameraX, Wear, XR, TV, cars, Play, performance, AGP 9 upgrade, R8. Focused where LLMs underperform. Apache-2.0, 10.2k ⭐
+
+🔗 https://github.com/android/skills  
+
+```bash
+/plugin marketplace add android/skills
+/plugin install android-skills@android-skills
+```
+
+`#android #jetpack-compose #kotlin #mobile #official #google #skill`
+
+<a id="t160"></a>
+#### #160 · fastlane — 🗃️ Git Repo
+
+The classic tool to automate building and releasing iOS and Android apps — screenshots, code signing, TestFlight/Play uploads, metadata. MIT, 42.5k ⭐
+
+🔗 https://github.com/fastlane/fastlane  
+
+```bash
+brew install fastlane
+# then in your app folder:
+fastlane init
+```
+
+`#ios #android #release #automation #ci #app-store #screenshots`
+
 ### Cowork
 
 <a id="t37"></a>
@@ -2152,6 +2517,20 @@ EmbeddingGemma 2 turned into speech-to-text — transcribes 1 hour of audio in 1
 ```
 
 `#stt #macos #local #fast #gemma #on-device #free`
+
+<a id="t143"></a>
+#### #143 · Cheip OS — 🗃️ Git Repo
+
+Recycle your old phone — a Rust OS on mainline Linux + postmarketOS for phones and tablets that stopped getting updates (incl. Lumia / Windows Phone). GPL-3.0, 861 ⭐
+
+🔗 https://github.com/cheipstudio-cmyk/cheip-os  
+
+```bash
+git clone https://github.com/cheipstudio-cmyk/cheip-os
+# See repo README for setup
+```
+
+`#os #mobile-linux #postmarketos #rust #e-waste #phone #open-source`
 
 ### Security
 
@@ -2395,4 +2774,4 @@ npx skills add hardikpandya/stop-slop
 
 ---
 
-*141 tools total · generated from tools.json*
+*166 tools total · generated from tools.json*

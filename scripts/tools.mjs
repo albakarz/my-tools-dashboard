@@ -16,7 +16,7 @@ const P = f => path.join(ROOT, f)
 export const TYPES = { 'Skill': '⚡', 'MCP': '🔌', 'Git Repo': '🗃️' }
 export const CATEGORIES = [
   'AI & LLM', 'Design & Animation', 'Video Analysis', 'Marketing', 'Engineering', 'Dev Tools',
-  'Cowork', 'Utility', 'Security', 'Infrastructure', 'Collections', 'Writing & Quality',
+  'Mobile Dev', 'Cowork', 'Utility', 'Security', 'Infrastructure', 'Collections', 'Writing & Quality',
 ]
 
 // Synonym → canonical tag. Applied automatically on every build.

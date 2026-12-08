@@ -29,7 +29,7 @@ Or read `README.md` → "Use-case index" first; it answers most "which tool does
   "codeSetup": "shell install / clone command", "tags": ["lowercase","kebab-case"] }
 ```
 
-Categories (must match exactly): AI & LLM · Design & Animation · Video Analysis (video generation/editing/analysis) · Marketing · Engineering · Dev Tools · Cowork · Utility · Security · Infrastructure · Collections · Writing & Quality.
+Categories (must match exactly): AI & LLM · Design & Animation · Video Analysis (video generation/editing/analysis) · Marketing · Engineering · Dev Tools · Mobile Dev (iOS/Android/Expo, app store) · Cowork · Utility · Security · Infrastructure · Collections · Writing & Quality.
 
 ## Rules
 

@@ -2777,5 +2777,465 @@
       "saas",
       "paid"
     ]
+  },
+  {
+    "id": 142,
+    "chatSetup": "",
+    "name": "cpui",
+    "type": "Git Repo",
+    "category": "Dev Tools",
+    "desc": "Build native desktop apps in Rust, rendered entirely on the CPU (no GPU needed). Immediate-mode GUI framework with built-in icons. Apache-2.0, 363 ⭐",
+    "link": "https://github.com/DEEIX-AI/cpui",
+    "codeSetup": "git clone https://github.com/DEEIX-AI/cpui\n# See repo README for setup",
+    "tags": [
+      "rust",
+      "gui",
+      "desktop",
+      "framework",
+      "ui",
+      "cpu",
+      "immediate-mode"
+    ]
+  },
+  {
+    "id": 143,
+    "chatSetup": "",
+    "name": "Cheip OS",
+    "type": "Git Repo",
+    "category": "Utility",
+    "desc": "Recycle your old phone — a Rust OS on mainline Linux + postmarketOS for phones and tablets that stopped getting updates (incl. Lumia / Windows Phone). GPL-3.0, 861 ⭐",
+    "link": "https://github.com/cheipstudio-cmyk/cheip-os",
+    "codeSetup": "git clone https://github.com/cheipstudio-cmyk/cheip-os\n# See repo README for setup",
+    "tags": [
+      "os",
+      "mobile-linux",
+      "postmarketos",
+      "rust",
+      "e-waste",
+      "phone",
+      "open-source"
+    ]
+  },
+  {
+    "id": 144,
+    "chatSetup": "",
+    "name": "mcpfs (OpenAI)",
+    "type": "MCP",
+    "category": "Dev Tools",
+    "desc": "Official OpenAI MCP filesystem tools written in Rust — gives agents file read/write/search over MCP. Apache-2.0, new (33 ⭐)",
+    "link": "https://github.com/openai/mcpfs",
+    "codeSetup": "git clone https://github.com/openai/mcpfs\n# See repo README for setup",
+    "tags": [
+      "mcp",
+      "filesystem",
+      "files",
+      "rust",
+      "openai",
+      "official"
+    ]
+  },
+  {
+    "id": 145,
+    "chatSetup": "",
+    "name": "Sculta",
+    "type": "MCP",
+    "category": "Design & Animation",
+    "desc": "1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep/CAD modeling engine, CLI and MCP server. Exports glTF, STEP, 3MF. GPL-3.0, 12.3k ⭐",
+    "link": "https://github.com/wrong-nebula/sculta",
+    "codeSetup": "git clone https://github.com/wrong-nebula/sculta\n# See repo README for setup",
+    "tags": [
+      "3d",
+      "cad",
+      "blender",
+      "mcp",
+      "rust",
+      "gltf",
+      "step",
+      "agent"
+    ]
+  },
+  {
+    "id": 146,
+    "chatSetup": "/plugin marketplace add wespreadjam/openaeo\n/plugin install openaeo@jam\n# Then: \"run an OpenAEO audit for example.com\"",
+    "name": "OpenAEO",
+    "type": "Skill",
+    "category": "Marketing",
+    "desc": "Get your product recommended by ChatGPT, Claude, Gemini, Perplexity & Google AI. Skill runs a full AEO audit — builds buyer questions, scores mentions vs competitors, checks AI crawler access, then a ranked fix list + drafts pages. Plus a free AEO knowledge base. No API keys. MIT, 628 ⭐ (by Jam)",
+    "link": "https://github.com/wespreadjam/openaeo",
+    "codeSetup": "claude plugin marketplace add wespreadjam/openaeo\nclaude plugin install openaeo@jam",
+    "tags": [
+      "aeo",
+      "geo",
+      "seo",
+      "ai-search",
+      "marketing",
+      "audit",
+      "competitor",
+      "free"
+    ]
+  },
+  {
+    "id": 147,
+    "chatSetup": "",
+    "name": "It",
+    "type": "Git Repo",
+    "category": "Dev Tools",
+    "desc": "Lets an AI agent (Claude Code, Codex, OpenCode) put a live, interactive page on any screen you own and brings what you do on it back into the conversation — human-in-the-loop agent UI, local-first. 182 ⭐",
+    "link": "https://github.com/Aaryan-Kapoor/it",
+    "codeSetup": "git clone https://github.com/Aaryan-Kapoor/it\n# See repo README for setup\n# Site: https://itcan.do",
+    "tags": [
+      "agent-ui",
+      "human-in-the-loop",
+      "claude-code",
+      "codex",
+      "local",
+      "interactive"
+    ]
+  },
+  {
+    "id": 148,
+    "chatSetup": "",
+    "name": "Material 3 Expressive Skill",
+    "type": "Skill",
+    "category": "Design & Animation",
+    "desc": "Agent skill for designing, building and reviewing UIs with Material 3 Expressive across Android (Compose), Flutter, Web — theming, motion, adaptive layouts, accessibility. MIT, 45 ⭐",
+    "link": "https://github.com/asimawdah/material-expressive-skill",
+    "codeSetup": "npx skills add asimawdah/material-expressive-skill",
+    "tags": [
+      "material-design",
+      "android",
+      "flutter",
+      "jetpack-compose",
+      "design",
+      "skill",
+      "accessibility"
+    ]
+  },
+  {
+    "id": 149,
+    "chatSetup": "",
+    "name": "Flux TTS (Deepgram) 💳",
+    "type": "Git Repo",
+    "category": "AI & LLM",
+    "desc": "💳 Paid API — Deepgram's conversation-native text-to-speech for real-time voice agents. Keeps tone/pacing across turns, native barge-in handling, ~80ms to first audio. WebSocket /v2/speak, works with Pipecat; cloud or self-hosted",
+    "link": "https://developers.deepgram.com/docs/flux-tts/overview",
+    "codeSetup": "# API — get a key at https://deepgram.com\n# Quickstart: https://developers.deepgram.com/docs/flux-tts/quickstart",
+    "tags": [
+      "tts",
+      "voice",
+      "voice-agent",
+      "realtime",
+      "deepgram",
+      "api",
+      "paid"
+    ]
+  },
+  {
+    "id": 150,
+    "chatSetup": "",
+    "name": "lemo-opuscar",
+    "type": "Skill",
+    "category": "Video Analysis",
+    "desc": "Claude Code skill for short films with NO video model — 51 film styles, each a style prompt + a demo film made entirely in code (canvas/Three.js/ffmpeg) by Claude Opus 5.5, plus directing guides. Great for launch/promo videos. MIT, 4.6k ⭐",
+    "link": "https://github.com/lemomo-ai/lemo-opuscar",
+    "codeSetup": "npx skills add lemomo-ai/lemo-opuscar",
+    "tags": [
+      "video",
+      "short-film",
+      "motion-graphics",
+      "threejs",
+      "ffmpeg",
+      "claude-code",
+      "skill",
+      "launch"
+    ]
+  },
+  {
+    "id": 151,
+    "chatSetup": "",
+    "name": "Code with Beto Skills",
+    "type": "Skill",
+    "category": "Mobile Dev",
+    "desc": "Agent skills and plugins to help mobile devs ship better React Native / Expo apps faster. MIT, 160 ⭐",
+    "link": "https://github.com/code-with-beto/skills",
+    "codeSetup": "npx skills add code-with-beto/skills",
+    "tags": [
+      "expo",
+      "react-native",
+      "mobile",
+      "skill"
+    ]
+  },
+  {
+    "id": 152,
+    "chatSetup": "",
+    "name": "Swift iOS Skills",
+    "type": "Skill",
+    "category": "Mobile Dev",
+    "desc": "86 agent skills for iOS 26+ with Swift 6.3 — Liquid Glass, Foundation Models, StoreKit 2, SwiftData, concurrency. No deprecated patterns. 1.3k ⭐",
+    "link": "https://github.com/dpearson2699/swift-ios-skills",
+    "codeSetup": "npx skills add dpearson2699/swift-ios-skills --all",
+    "tags": [
+      "ios",
+      "swift",
+      "swiftui",
+      "apple",
+      "mobile",
+      "skill"
+    ]
+  },
+  {
+    "id": 153,
+    "chatSetup": "",
+    "name": "ASO Skills",
+    "type": "Skill",
+    "category": "Marketing",
+    "desc": "App Store Optimization skills — keyword research, metadata optimization, competitor analysis and app growth for indie devs. Works with Claude Code/Cursor. MIT, 2.2k ⭐ (by Appeeky)",
+    "link": "https://github.com/appeeky/aso-skills",
+    "codeSetup": "npx skills add appeeky/aso-skills",
+    "tags": [
+      "aso",
+      "app-store",
+      "marketing",
+      "keywords",
+      "mobile",
+      "growth",
+      "skill"
+    ]
+  },
+  {
+    "id": 154,
+    "chatSetup": "",
+    "name": "App Store Preflight",
+    "type": "Skill",
+    "category": "Mobile Dev",
+    "desc": "Scans iOS/macOS projects for App Store rejection patterns before you submit. MIT, 1.4k ⭐",
+    "link": "https://github.com/truongduy2611/app-store-preflight-skills",
+    "codeSetup": "npx skills add truongduy2611/app-store-preflight-skills",
+    "tags": [
+      "ios",
+      "macos",
+      "app-store",
+      "review",
+      "submission",
+      "skill"
+    ]
+  },
+  {
+    "id": 155,
+    "chatSetup": "/plugin marketplace add twostraws/SwiftUI-Agent-Skill\n/plugin install swiftui-pro@swiftui-agent-skill",
+    "name": "SwiftUI Pro",
+    "type": "Skill",
+    "category": "Mobile Dev",
+    "desc": "Paul Hudson's (Hacking with Swift) SwiftUI skill — targets the mistakes LLMs actually make: deprecated API, VoiceOver, performance, navigation, state. iOS 26+. Also SwiftData/Concurrency/Testing Pro siblings. MIT, 6.6k ⭐",
+    "link": "https://github.com/twostraws/swiftui-agent-skill",
+    "codeSetup": "npx skills add https://github.com/twostraws/swiftui-agent-skill --skill swiftui-pro",
+    "tags": [
+      "swiftui",
+      "ios",
+      "swift",
+      "apple",
+      "accessibility",
+      "skill"
+    ]
+  },
+  {
+    "id": 156,
+    "chatSetup": "",
+    "name": "Expo Skills (official)",
+    "type": "Skill",
+    "category": "Mobile Dev",
+    "desc": "Official Expo agent skills for Expo projects and EAS (build, submit, update). MIT, 4.2k ⭐",
+    "link": "https://github.com/expo/skills",
+    "codeSetup": "npx skills add expo/skills",
+    "tags": [
+      "expo",
+      "react-native",
+      "eas",
+      "mobile",
+      "official",
+      "skill"
+    ]
+  },
+  {
+    "id": 157,
+    "chatSetup": "/plugin marketplace add android/skills\n/plugin install android-skills@android-skills",
+    "name": "Android Skills (official)",
+    "type": "Skill",
+    "category": "Mobile Dev",
+    "desc": "Google's official Android agent skills — Compose, navigation, CameraX, Wear, XR, TV, cars, Play, performance, AGP 9 upgrade, R8. Focused where LLMs underperform. Apache-2.0, 10.2k ⭐",
+    "link": "https://github.com/android/skills",
+    "codeSetup": "android skills add --all",
+    "tags": [
+      "android",
+      "jetpack-compose",
+      "kotlin",
+      "mobile",
+      "official",
+      "google",
+      "skill"
+    ]
+  },
+  {
+    "id": 158,
+    "chatSetup": "",
+    "name": "OpenGame",
+    "type": "Git Repo",
+    "category": "Dev Tools",
+    "desc": "\"Unity & Unreal for AI agents\" — turns Claude Code, Codex, DeepSeek etc. into a game studio with 100+ viral games to remix. Publish 3D & mini-games to TikTok, WeChat, Telegram, itch.io. Apache-2.0, 307 ⭐",
+    "link": "https://github.com/nexu-io/opengame",
+    "codeSetup": "git clone https://github.com/nexu-io/opengame\n# See repo README for setup",
+    "tags": [
+      "gamedev",
+      "mini-games",
+      "threejs",
+      "claude-code",
+      "mcp",
+      "agent"
+    ]
+  },
+  {
+    "id": 159,
+    "chatSetup": "",
+    "name": "OCRia-nano-1 (LiteParse)",
+    "type": "Git Repo",
+    "category": "AI & LLM",
+    "desc": "LlamaIndex's 8.1M-param open-weights OCR model — fast document parsing (text, tables, layout) on your CPU, ~426ms/page, multilingual incl. RTL/Arabic. Outputs Markdown/JSON via the open-source LiteParse parser",
+    "link": "https://github.com/run-llama/liteparse",
+    "codeSetup": "pip install liteparse\nlit models pull ocria-nano\nlit parse doc.pdf --format markdown",
+    "tags": [
+      "ocr",
+      "pdf",
+      "document-parsing",
+      "local",
+      "cpu",
+      "llamaindex",
+      "tables"
+    ]
+  },
+  {
+    "id": 160,
+    "chatSetup": "",
+    "name": "fastlane",
+    "type": "Git Repo",
+    "category": "Mobile Dev",
+    "desc": "The classic tool to automate building and releasing iOS and Android apps — screenshots, code signing, TestFlight/Play uploads, metadata. MIT, 42.5k ⭐",
+    "link": "https://github.com/fastlane/fastlane",
+    "codeSetup": "brew install fastlane\n# then in your app folder:\nfastlane init",
+    "tags": [
+      "ios",
+      "android",
+      "release",
+      "automation",
+      "ci",
+      "app-store",
+      "screenshots"
+    ]
+  },
+  {
+    "id": 161,
+    "chatSetup": "",
+    "name": "ZONOS3-Mini",
+    "type": "Git Repo",
+    "category": "AI & LLM",
+    "desc": "Zyphra's compact zero-shot voice-cloning TTS — real-time and on-device (MLX/GGML), strong voice control. MIT, 409 ⭐",
+    "link": "https://github.com/zyphra/zonos3-mini",
+    "codeSetup": "git clone https://github.com/Zyphra/ZONOS3-Mini\n# See repo README for setup",
+    "tags": [
+      "tts",
+      "voice-cloning",
+      "on-device",
+      "local",
+      "mlx",
+      "voice"
+    ]
+  },
+  {
+    "id": 162,
+    "chatSetup": "",
+    "name": "Open Vision Banana",
+    "type": "Git Repo",
+    "category": "AI & LLM",
+    "desc": "Open recipe for turning pretrained image-to-image generators into unified models for visual perception, generation and editing. Research code, 78 ⭐",
+    "link": "https://github.com/OpenVisionBanana/OpenVisionBanana",
+    "codeSetup": "git clone https://github.com/OpenVisionBanana/OpenVisionBanana\n# See repo README for setup",
+    "tags": [
+      "image",
+      "image-editing",
+      "ai-generation",
+      "vision",
+      "research"
+    ]
+  },
+  {
+    "id": 163,
+    "chatSetup": "",
+    "name": "Depth Pro 2 (Apple)",
+    "type": "Git Repo",
+    "category": "AI & LLM",
+    "desc": "Apple research model — sharp, temporally consistent metric depth from a single image or video. Useful for 3D/VFX. 147 ⭐ (Apple sample-code license)",
+    "link": "https://github.com/apple-aiml-research/ml-depth-pro-2",
+    "codeSetup": "git clone https://github.com/apple-aiml-research/ml-depth-pro-2\n# See repo README for setup",
+    "tags": [
+      "depth-estimation",
+      "3d",
+      "video",
+      "apple",
+      "vision",
+      "research"
+    ]
+  },
+  {
+    "id": 164,
+    "chatSetup": "",
+    "name": "Modern Web Guidance (Google Chrome)",
+    "type": "Skill",
+    "category": "Engineering",
+    "desc": "Official Google Chrome guidance that keeps your coding agent up to date with the latest web platform best practices. Apache-2.0, 21.5k ⭐",
+    "link": "https://github.com/googlechrome/modern-web-guidance",
+    "codeSetup": "git clone https://github.com/GoogleChrome/modern-web-guidance\n# See repo README for setup\n# Docs: https://goo.gle/modern-web-guidance",
+    "tags": [
+      "web",
+      "best-practice",
+      "frontend",
+      "chrome",
+      "google",
+      "official"
+    ]
+  },
+  {
+    "id": 165,
+    "chatSetup": "",
+    "name": "SkillOpt (Microsoft)",
+    "type": "Git Repo",
+    "category": "AI & LLM",
+    "desc": "Microsoft text-space optimizer that trains reusable natural-language skills for agents — edits a skill from run trajectories, keeps changes only if validation improves, outputs a deployable best_skill.md. MIT, 19k ⭐",
+    "link": "https://github.com/microsoft/skillopt",
+    "codeSetup": "git clone https://github.com/microsoft/SkillOpt\n# See repo README for setup",
+    "tags": [
+      "skill",
+      "optimization",
+      "agent",
+      "self-improving",
+      "microsoft"
+    ]
+  },
+  {
+    "id": 166,
+    "chatSetup": "",
+    "name": "Astryx (Meta)",
+    "type": "Git Repo",
+    "category": "Design & Animation",
+    "desc": "Meta's open-source design system — fully customizable and agent-ready components. MIT, 14.5k ⭐",
+    "link": "https://github.com/meta/astryx",
+    "codeSetup": "git clone https://github.com/meta/astryx\n# See repo README for setup\n# Docs: http://astryx.atmeta.com",
+    "tags": [
+      "design-system",
+      "components",
+      "ui",
+      "react",
+      "meta",
+      "agent-ready"
+    ]
   }
 ]
