@@ -1,6 +1,6 @@
 # My Tools Dashboard
 
-166 AI tools — Skills ⚡, MCPs 🔌, and Git Repos 🗃️ — curated for Claude Code and Cowork workflows.  
+167 AI tools — Skills ⚡, MCPs 🔌, and Git Repos 🗃️ — curated for Claude Code and Cowork workflows.  
 💳 = paid / subscription required · ⚠️ = grey-area or broken, use with caution
 
 > **For AI agents:** the source of truth is [`tools.json`](tools.json). Read [`CLAUDE.md`](CLAUDE.md) for how to search and add tools. This README is generated — do not edit by hand.
@@ -50,7 +50,7 @@
 - **iOS / Android / car app dev** → [simslim](#t94) · [AndroidAutoMaker](#t136) · [Code with Beto Skills](#t151) · [Swift iOS Skills](#t152) · [App Store Preflight](#t154) · [SwiftUI Pro](#t155) · [Expo Skills (official)](#t156) · [Android Skills (official)](#t157) · [fastlane](#t160)
 - **Launch on the App Store / Play Store (ASO, review, release)** → [ASO Skills](#t153) · [App Store Preflight](#t154) · [fastlane](#t160) · [brag](#t78) · [lemo-opuscar](#t150)
 - **Get recommended by ChatGPT / AI search (AEO)** → [OpenAEO](#t146) · [openSEO](#t75) 💳
-- **Read PDFs and scans (OCR) locally** → [OCRia-nano-1 (LiteParse)](#t159)
+- **Read PDFs, Office docs and scans (convert to Markdown / OCR)** → [OCRia-nano-1 (LiteParse)](#t159) · [MarkItDown (Microsoft)](#t167)
 - **Find more skills and tool collections** → [find-skill](#t14) · [Awesome Agent Skills](#t42) · [Awesome Claude Design](#t21) · [Skillry](#t118) 💳 · [Caldo Skills](#t140) · [SkillOpt (Microsoft)](#t165)
 - **Set up and tune Claude Code / Cowork** → [Claude Code Setup (Official)](#t52) · [Claude.md Management](#t38) · [Skill Creator (Anthropic)](#t37) · [ribbon](#t91) · [Herdr](#t87) · [Caveman](#t41) · [Claude for Small Business](#t67) · [last30days](#t15)
 - **Predict scenarios / decision models** → [MiroFish](#t86) · [jev-trade](#t81) ⚠️ · [Laya](#t70) · [Kev](#t85)
@@ -230,6 +230,7 @@
 | 164 | [Modern Web Guidance (Google Chrome)](#t164) | ⚡ | Engineering | Official Google Chrome guidance that keeps your coding agent up to date with the latest web platform best pra… |
 | 165 | [SkillOpt (Microsoft)](#t165) | 🗃️ | AI & LLM | Microsoft text-space optimizer that trains reusable natural-language skills for agents — edits a skill from r… |
 | 166 | [Astryx (Meta)](#t166) | 🗃️ | Design & Animation | Meta's open-source design system — fully customizable and agent-ready components. MIT, 14.5k ⭐ |
+| 167 | [MarkItDown (Microsoft)](#t167) | 🗃️ | Utility | Microsoft Python tool that converts almost any file to clean, LLM-ready Markdown — PDF, Word, PowerPoint, Exc… |
 
 ---
 
@@ -2532,6 +2533,20 @@ git clone https://github.com/cheipstudio-cmyk/cheip-os
 
 `#os #mobile-linux #postmarketos #rust #e-waste #phone #open-source`
 
+<a id="t167"></a>
+#### #167 · MarkItDown (Microsoft) — 🗃️ Git Repo
+
+Microsoft Python tool that converts almost any file to clean, LLM-ready Markdown — PDF, Word, PowerPoint, Excel, HTML, CSV/JSON/XML, EPUB, ZIP, images, audio, YouTube URLs. Keeps headings, lists, tables and links. CLI + Python API + markitdown-mcp server for agents. Optional OCR plugin and Azure add-ons (paid). MIT
+
+🔗 https://github.com/microsoft/markitdown  
+
+```bash
+pip install 'markitdown[all]'
+markitdown file.pdf -o file.md
+```
+
+`#markdown #pdf #docx #pptx #xlsx #conversion #document-parsing #mcp #microsoft #llm`
+
 ### Security
 
 <a id="t22"></a>
@@ -2774,4 +2789,4 @@ npx skills add hardikpandya/stop-slop
 
 ---
 
-*166 tools total · generated from tools.json*
+*167 tools total · generated from tools.json*

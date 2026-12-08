@@ -3237,5 +3237,27 @@
       "meta",
       "agent-ready"
     ]
+  },
+  {
+    "id": 167,
+    "name": "MarkItDown (Microsoft)",
+    "type": "Git Repo",
+    "category": "Utility",
+    "desc": "Microsoft Python tool that converts almost any file to clean, LLM-ready Markdown — PDF, Word, PowerPoint, Excel, HTML, CSV/JSON/XML, EPUB, ZIP, images, audio, YouTube URLs. Keeps headings, lists, tables and links. CLI + Python API + markitdown-mcp server for agents. Optional OCR plugin and Azure add-ons (paid). MIT",
+    "link": "https://github.com/microsoft/markitdown",
+    "chatSetup": "",
+    "codeSetup": "pip install 'markitdown[all]'\nmarkitdown file.pdf -o file.md",
+    "tags": [
+      "markdown",
+      "pdf",
+      "docx",
+      "pptx",
+      "xlsx",
+      "conversion",
+      "document-parsing",
+      "mcp",
+      "microsoft",
+      "llm"
+    ]
   }
 ]
