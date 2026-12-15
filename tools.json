@@ -3259,5 +3259,190 @@
       "microsoft",
       "llm"
     ]
+  },
+  {
+    "id": 168,
+    "chatSetup": "",
+    "name": "TokenEconomizer (Microsoft)",
+    "type": "Git Repo",
+    "category": "AI & LLM",
+    "desc": "Microsoft research — black-box cost control for coding agents: learns from past runs to cut token spend without touching the agent internals. Apache-2.0, 959 ⭐",
+    "link": "https://github.com/microsoft/TokenEconomizer",
+    "codeSetup": "git clone https://github.com/microsoft/TokenEconomizer\n# See repo README for setup",
+    "tags": [
+      "tokens",
+      "cost",
+      "coding-agent",
+      "optimization",
+      "microsoft",
+      "research"
+    ]
+  },
+  {
+    "id": 169,
+    "chatSetup": "",
+    "name": "Reverse API Engineer ⚠️",
+    "type": "Git Repo",
+    "category": "Dev Tools",
+    "desc": "⚠️ Check each site's terms before using its private API. Turns any website into a typed API client (10 languages): drive a browser, it captures the HAR traffic, your agent writes the client. Works with Claude Code, Cursor, Copilot, OpenCode. Runs locally, MIT",
+    "link": "https://github.com/kalil0321/reverse-api-engineer",
+    "codeSetup": "uv tool install reverse-api-engineer\n# Docs: https://reverseapi.dev/docs/",
+    "tags": [
+      "api",
+      "reverse-engineering",
+      "har",
+      "scraping",
+      "claude-code",
+      "typed-client",
+      "local"
+    ]
+  },
+  {
+    "id": 170,
+    "chatSetup": "",
+    "name": "Phonon TTS (Gradium)",
+    "type": "Git Repo",
+    "category": "AI & LLM",
+    "desc": "Tiny open on-device text-to-speech (~40M params) now in 15 languages incl. Arabic — #1 on Hugging Face Open TTS Leaderboard for most of them. Runs on phone, laptop CPU or in a browser tab, ~5ms to first audio, voice cloning. Rust runtime (ptts) for Python, npm, Swift, Android, Docker. Weights CC BY-NC (non-commercial; English 31M is Apache-2.0)",
+    "link": "https://huggingface.co/gradium/phonon-40m-ar",
+    "codeSetup": "uvx ptts --model hf://gradium/phonon-40m-ar --lang ar --quant q8 \"مرحبًا من فونون.\" -o speech.wav\n# All languages: https://huggingface.co/collections/gradium/phonon",
+    "tags": [
+      "tts",
+      "arabic",
+      "on-device",
+      "local",
+      "voice",
+      "voice-cloning",
+      "multilingual",
+      "non-commercial"
+    ]
+  },
+  {
+    "id": 171,
+    "chatSetup": "",
+    "name": "Open Bot Avatar",
+    "type": "Git Repo",
+    "category": "Design & Animation",
+    "desc": "A JSON spec + renderer for interactive, animated SVG avatars for AI agents and bots. MIT, 157 ⭐",
+    "link": "https://github.com/DominikScholz/open-bot-avatar",
+    "codeSetup": "git clone https://github.com/DominikScholz/open-bot-avatar\n# See repo README for setup\n# Demo: https://dominikscholz.github.io/open-bot-avatar/",
+    "tags": [
+      "avatar",
+      "agent",
+      "animation",
+      "svg",
+      "json",
+      "bot"
+    ]
+  },
+  {
+    "id": 172,
+    "chatSetup": "",
+    "name": "MCP SuperAssistant-G ⚠️",
+    "type": "MCP",
+    "category": "Dev Tools",
+    "desc": "⚠️ Drives the Gemini web app through a browser extension — may conflict with Google's ToS. Turns Gemini Web & Google AI Studio into a local coding agent via MCP: read/edit local projects, run commands, auto-loop tool calls. GPL-3.0, 893 ⭐",
+    "link": "https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G",
+    "codeSetup": "git clone https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G\n# See repo README for setup",
+    "tags": [
+      "mcp",
+      "gemini",
+      "chrome-extension",
+      "coding-agent",
+      "mcp-client",
+      "browser"
+    ]
+  },
+  {
+    "id": 173,
+    "chatSetup": "",
+    "name": "DevPik Open Source Picks",
+    "type": "Git Repo",
+    "category": "Collections",
+    "desc": "Website with plain-English write-ups of notable GitHub repos — what each does, how to install it, and whether it's worth your time. Same site has 50+ free dev tools (JSON formatter, regex tester…)",
+    "link": "https://www.devpik.com/open-source",
+    "codeSetup": "# Website — browse at https://www.devpik.com/open-source",
+    "tags": [
+      "collection",
+      "open-source",
+      "reviews",
+      "directory",
+      "free"
+    ]
+  },
+  {
+    "id": 174,
+    "chatSetup": "",
+    "name": "PoseWear",
+    "type": "Git Repo",
+    "category": "Design & Animation",
+    "desc": "Pose, outfit & portrait reference library with bilingual (EN/中文) prompts and in-browser AI virtual try-on (Gemini, GPT-Image, Seedream). PWA, MIT, 343 ⭐",
+    "link": "https://github.com/atuizz/posewear",
+    "codeSetup": "# Web app: https://posewear.pages.dev\ngit clone https://github.com/atuizz/posewear\n# See repo README for setup",
+    "tags": [
+      "pose-reference",
+      "fashion",
+      "virtual-try-on",
+      "prompt",
+      "image",
+      "ai-generation"
+    ]
+  },
+  {
+    "id": 175,
+    "chatSetup": "",
+    "name": "SpriteCast",
+    "type": "Skill",
+    "category": "Dev Tools",
+    "desc": "Claude Code plugin that draws game sprites at your game's exact camera angle in your art style — props, 8-direction walking characters, characters seated on your own furniture (3D-guided). Isometric-friendly. MIT, 308 ⭐",
+    "link": "https://github.com/Sunghwan0112/spritecast",
+    "codeSetup": "git clone https://github.com/Sunghwan0112/spritecast\n# See repo README for setup",
+    "tags": [
+      "gamedev",
+      "sprites",
+      "sprite-sheet",
+      "isometric",
+      "pixel-art",
+      "claude-code",
+      "plugin"
+    ]
+  },
+  {
+    "id": 176,
+    "chatSetup": "",
+    "name": "motlab",
+    "type": "Skill",
+    "category": "Video Analysis",
+    "desc": "Video as code — canvas scenes rendered with WebCodecs in headless Chrome, a review viewer, and agent skills that build the video from your reference clips/images. Good for promo & motion-graphics videos. MIT, 107 ⭐",
+    "link": "https://github.com/staryone/motlab",
+    "codeSetup": "git clone https://github.com/staryone/motlab\n# See repo README for setup",
+    "tags": [
+      "video",
+      "motion-graphics",
+      "canvas",
+      "webcodecs",
+      "claude-code",
+      "skill",
+      "launch"
+    ]
+  },
+  {
+    "id": 177,
+    "chatSetup": "",
+    "name": "rust-anything",
+    "type": "Skill",
+    "category": "Engineering",
+    "desc": "Rewrite your app in Rust one piece at a time, checked against the original's recorded behavior at every step. Works on CLIs, HTTP servers and libraries in TypeScript, Python, C, Go, Ruby, Java. Agent skills + MCP for Claude Code/Codex. MIT, 412 ⭐",
+    "link": "https://github.com/erkamyaman/rust-anything",
+    "codeSetup": "npx rust-anything\n# npm: https://www.npmjs.com/package/rust-anything",
+    "tags": [
+      "rust",
+      "migration",
+      "rewrite",
+      "performance",
+      "claude-code",
+      "codex",
+      "mcp"
+    ]
   }
 ]

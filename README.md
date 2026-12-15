@@ -1,6 +1,6 @@
 # My Tools Dashboard
 
-167 AI tools — Skills ⚡, MCPs 🔌, and Git Repos 🗃️ — curated for Claude Code and Cowork workflows.  
+177 AI tools — Skills ⚡, MCPs 🔌, and Git Repos 🗃️ — curated for Claude Code and Cowork workflows.  
 💳 = paid / subscription required · ⚠️ = grey-area or broken, use with caution
 
 > **For AI agents:** the source of truth is [`tools.json`](tools.json). Read [`CLAUDE.md`](CLAUDE.md) for how to search and add tools. This README is generated — do not edit by hand.
@@ -13,10 +13,10 @@
 
 *"I want to…" → the tools for it.*
 
-- **Make a launch / release video for my app** → [brag](#t78) · [stageshow](#t98) · [motionmaxxing](#t138) · [WhatShips](#t121) · [lemo-opuscar](#t150)
+- **Make a launch / release video for my app** → [brag](#t78) · [stageshow](#t98) · [motionmaxxing](#t138) · [WhatShips](#t121) · [lemo-opuscar](#t150) · [motlab](#t176)
 - **Turn a product or footage into video ads** → [Arcads Claude Code](#t50) · [MoneyPrinterTurbo](#t49) · [Pixelle-Video](#t59)
 - **Generate short-form videos (TikTok, Reels, Shorts) from a topic** → [MoneyPrinterTurbo](#t49) · [Pixelle-Video](#t59) · [Open Higgsfield](#t80)
-- **Generate AI images or video on my own machine** → [Open Higgsfield](#t80) · [OmniChar Studio](#t74) · [Pixelle-Video](#t59) · [Open Vision Banana](#t162)
+- **Generate AI images or video on my own machine** → [Open Higgsfield](#t80) · [OmniChar Studio](#t74) · [Pixelle-Video](#t59) · [Open Vision Banana](#t162) · [PoseWear](#t174)
 - **Edit video with AI** → [Palmier Pro](#t66) 💳 · [JoyAI-Video-Edit](#t123) · [motionmaxxing](#t138)
 - **Let Claude watch / analyze a video or screen recording** → [claude-video](#t23) · [claude-real-video](#t44) · [claude-watch](#t24)
 - **Schedule and automate social media posts** → [Postiz](#t114) · [Instagram Agent Skill](#t124) · [Kevs-IOS-Agents](#t71) ⚠️
@@ -28,31 +28,31 @@
 - **Add web animation and motion** → [GSAP Skills (official)](#t9) · [GSAP Master MCP](#t19) · [Motion.dev](#t122) · [Emil Kowalski](#t4) · [emilkowalski/skills (full)](#t100) · [apple-design](#t58) · [Rive MCP](#t89)
 - **Typography, colors, layout and accessibility** → [better-typography](#t54) · [better-colors](#t55) · [better-layout](#t57) · [better-accessibility](#t56)
 - **Animated icons and logos** → [Kubai Icons](#t128) · [logo-design-skill](#t93)
-- **Product demo visuals and spec drawings** → [stageshow](#t98) · [dimensional-drawing](#t88)
+- **Product demo visuals and spec drawings** → [stageshow](#t98) · [dimensional-drawing](#t88) · [Open Bot Avatar](#t171)
 - **3D, scroll worlds and 3D scans** → [Spline 3D Integration](#t10) · [Scroll-World](#t46) 💳 · [3d-model-anything](#t110) · [Sculta](#t145) · [Depth Pro 2 (Apple)](#t163)
 - **Generative art and hand-drawn animation (p5.js)** → [ClaudeAnimationBase](#t125) · [p5.brush](#t135)
 - **Charts and infographics** → [AntV Infographic](#t6) · [Graphify](#t7)
-- **Review, clean up and improve code** → [Code Review (Addy)](#t32) · [Code Simplifier](#t31) · [shadcn/improve](#t63) · [Feature Dev](#t30) · [Elephant-Goldfish Model](#t104)
+- **Review, clean up and improve code** → [Code Review (Addy)](#t32) · [Code Simplifier](#t31) · [shadcn/improve](#t63) · [Feature Dev](#t30) · [Elephant-Goldfish Model](#t104) · [rust-anything](#t177)
 - **Understand or untangle a codebase** → [floorplan](#t103) · [Caldo Skills](#t140) · [TypeScript LSP](#t34) · [shadcn/improve](#t63)
 - **Test a web app** → [Playwright / Webapp Testing](#t33)
 - **Get up-to-date library docs** → [Context7](#t36) · [Modern Web Guidance (Google Chrome)](#t164)
 - **A better agent workflow / methodology** → [Superpowers](#t27) · [G-stack](#t28) · [gstack](#t62) · [Karpathy Skills](#t29) · [paul-graham-skills](#t109) · [Context Engineering](#t2)
 - **Give agents memory, RAG or file search** → [memvid](#t107) · [LEANN](#t108) · [GBrain](#t61) · [DigUp](#t92) · [mcpfs (OpenAI)](#t144)
-- **Automate a browser / scrape the web** → [HeadlessX](#t76) · [browsentic](#t111) · [ego lite](#t48) · [Agent Reach](#t51) · [jev-browser-skill](#t68) 💳 · [jev-ultrafast](#t69) 💳
+- **Automate a browser / scrape the web** → [HeadlessX](#t76) · [browsentic](#t111) · [ego lite](#t48) · [Agent Reach](#t51) · [jev-browser-skill](#t68) 💳 · [jev-ultrafast](#t69) 💳 · [Reverse API Engineer](#t169) ⚠️
 - **Let AI control my desktop or phone** → [agent-desktop](#t126) · [Pinky](#t129) · [UI-TARS Desktop](#t130) · [Kevs-IOS-Agents](#t71) ⚠️ · [It](#t147)
-- **Voice: speech-to-text, text-to-speech, audio** → [EG2 Transcribe](#t133) · [FluidVoice](#t97) · [TinyTTS](#t82) · [Sophon-Realtime](#t132) · [earshot](#t106) · [Flux TTS (Deepgram)](#t149) 💳 · [ZONOS3-Mini](#t161)
+- **Voice: speech-to-text, text-to-speech, audio** → [EG2 Transcribe](#t133) · [FluidVoice](#t97) · [TinyTTS](#t82) · [Sophon-Realtime](#t132) · [earshot](#t106) · [Flux TTS (Deepgram)](#t149) 💳 · [ZONOS3-Mini](#t161) · [Phonon TTS (Gradium)](#t170)
 - **Run or fine-tune LLMs locally** → [MiniCPM](#t72) · [swarmLLM](#t83) · [Unsloth](#t113) · [Kev](#t85) · [Laya](#t70)
-- **Use multiple models / route between them** → [LLM Council](#t1) · [CLIProxyAPI](#t26) ⚠️ · [DeepSeek Harness](#t79)
+- **Use multiple models / route between them** → [LLM Council](#t1) · [CLIProxyAPI](#t26) ⚠️ · [DeepSeek Harness](#t79) · [MCP SuperAssistant-G](#t172) ⚠️
 - **Deploy and self-host (apps, email)** → [Coolify](#t105) · [Cloud Mail](#t139)
 - **Security: vet skills, reverse-engineer, protect code** → [Repello SkillCheck](#t22) · [Security Guidance](#t39) · [ghidra-mcp](#t101) · [BLA](#t102) · [ClearCam](#t127)
 - **Study AI system prompts (grey-area)** → [system_prompts_leaks](#t116) ⚠️ · [CL4R1T4S](#t117) ⚠️
-- **Build games** → [GameDev Resources](#t115) · [Genex Desktop](#t137) · [MengTo Skills](#t65) · [OpenGame](#t158)
+- **Build games** → [GameDev Resources](#t115) · [Genex Desktop](#t137) · [MengTo Skills](#t65) · [OpenGame](#t158) · [SpriteCast](#t175)
 - **iOS / Android / car app dev** → [simslim](#t94) · [AndroidAutoMaker](#t136) · [Code with Beto Skills](#t151) · [Swift iOS Skills](#t152) · [App Store Preflight](#t154) · [SwiftUI Pro](#t155) · [Expo Skills (official)](#t156) · [Android Skills (official)](#t157) · [fastlane](#t160)
 - **Launch on the App Store / Play Store (ASO, review, release)** → [ASO Skills](#t153) · [App Store Preflight](#t154) · [fastlane](#t160) · [brag](#t78) · [lemo-opuscar](#t150)
 - **Get recommended by ChatGPT / AI search (AEO)** → [OpenAEO](#t146) · [openSEO](#t75) 💳
 - **Read PDFs, Office docs and scans (convert to Markdown / OCR)** → [OCRia-nano-1 (LiteParse)](#t159) · [MarkItDown (Microsoft)](#t167)
-- **Find more skills and tool collections** → [find-skill](#t14) · [Awesome Agent Skills](#t42) · [Awesome Claude Design](#t21) · [Skillry](#t118) 💳 · [Caldo Skills](#t140) · [SkillOpt (Microsoft)](#t165)
-- **Set up and tune Claude Code / Cowork** → [Claude Code Setup (Official)](#t52) · [Claude.md Management](#t38) · [Skill Creator (Anthropic)](#t37) · [ribbon](#t91) · [Herdr](#t87) · [Caveman](#t41) · [Claude for Small Business](#t67) · [last30days](#t15)
+- **Find more skills and tool collections** → [find-skill](#t14) · [Awesome Agent Skills](#t42) · [Awesome Claude Design](#t21) · [Skillry](#t118) 💳 · [Caldo Skills](#t140) · [SkillOpt (Microsoft)](#t165) · [DevPik Open Source Picks](#t173)
+- **Set up and tune Claude Code / Cowork** → [Claude Code Setup (Official)](#t52) · [Claude.md Management](#t38) · [Skill Creator (Anthropic)](#t37) · [ribbon](#t91) · [Herdr](#t87) · [Caveman](#t41) · [Claude for Small Business](#t67) · [last30days](#t15) · [TokenEconomizer (Microsoft)](#t168)
 - **Predict scenarios / decision models** → [MiroFish](#t86) · [jev-trade](#t81) ⚠️ · [Laya](#t70) · [Kev](#t85)
 - **Get interviewed to extract what I know** → [Grill Me](#t43)
 - **Classical Arabic & Islamic books** → [turath-mcp](#t77)
@@ -231,6 +231,16 @@
 | 165 | [SkillOpt (Microsoft)](#t165) | 🗃️ | AI & LLM | Microsoft text-space optimizer that trains reusable natural-language skills for agents — edits a skill from r… |
 | 166 | [Astryx (Meta)](#t166) | 🗃️ | Design & Animation | Meta's open-source design system — fully customizable and agent-ready components. MIT, 14.5k ⭐ |
 | 167 | [MarkItDown (Microsoft)](#t167) | 🗃️ | Utility | Microsoft Python tool that converts almost any file to clean, LLM-ready Markdown — PDF, Word, PowerPoint, Exc… |
+| 168 | [TokenEconomizer (Microsoft)](#t168) | 🗃️ | AI & LLM | Microsoft research — black-box cost control for coding agents: learns from past runs to cut token spend witho… |
+| 169 | [Reverse API Engineer](#t169) ⚠️ | 🗃️ | Dev Tools | Check each site's terms before using its private API. Turns any website into a typed API client (10 languages… |
+| 170 | [Phonon TTS (Gradium)](#t170) | 🗃️ | AI & LLM | Tiny open on-device text-to-speech (~40M params) now in 15 languages incl. Arabic — #1 on Hugging Face Open T… |
+| 171 | [Open Bot Avatar](#t171) | 🗃️ | Design & Animation | A JSON spec + renderer for interactive, animated SVG avatars for AI agents and bots. MIT, 157 ⭐ |
+| 172 | [MCP SuperAssistant-G](#t172) ⚠️ | 🔌 | Dev Tools | Drives the Gemini web app through a browser extension — may conflict with Google's ToS. Turns Gemini Web & Go… |
+| 173 | [DevPik Open Source Picks](#t173) | 🗃️ | Collections | Website with plain-English write-ups of notable GitHub repos — what each does, how to install it, and whether… |
+| 174 | [PoseWear](#t174) | 🗃️ | Design & Animation | Pose, outfit & portrait reference library with bilingual (EN/中文) prompts and in-browser AI virtual try-on (Ge… |
+| 175 | [SpriteCast](#t175) | ⚡ | Dev Tools | Claude Code plugin that draws game sprites at your game's exact camera angle in your art style — props, 8-dir… |
+| 176 | [motlab](#t176) | ⚡ | Video Analysis | Video as code — canvas scenes rendered with WebCodecs in headless Chrome, a review viewer, and agent skills t… |
+| 177 | [rust-anything](#t177) | ⚡ | Engineering | Rewrite your app in Rust one piece at a time, checked against the original's recorded behavior at every step.… |
 
 ---
 
@@ -654,6 +664,34 @@ git clone https://github.com/microsoft/SkillOpt
 ```
 
 `#skill #optimization #agent #self-improving #microsoft`
+
+<a id="t168"></a>
+#### #168 · TokenEconomizer (Microsoft) — 🗃️ Git Repo
+
+Microsoft research — black-box cost control for coding agents: learns from past runs to cut token spend without touching the agent internals. Apache-2.0, 959 ⭐
+
+🔗 https://github.com/microsoft/TokenEconomizer  
+
+```bash
+git clone https://github.com/microsoft/TokenEconomizer
+# See repo README for setup
+```
+
+`#tokens #cost #coding-agent #optimization #microsoft #research`
+
+<a id="t170"></a>
+#### #170 · Phonon TTS (Gradium) — 🗃️ Git Repo
+
+Tiny open on-device text-to-speech (~40M params) now in 15 languages incl. Arabic — #1 on Hugging Face Open TTS Leaderboard for most of them. Runs on phone, laptop CPU or in a browser tab, ~5ms to first audio, voice cloning. Rust runtime (ptts) for Python, npm, Swift, Android, Docker. Weights CC BY-NC (non-commercial; English 31M is Apache-2.0)
+
+🔗 https://huggingface.co/gradium/phonon-40m-ar  
+
+```bash
+uvx ptts --model hf://gradium/phonon-40m-ar --lang ar --quant q8 "مرحبًا من فونون." -o speech.wav
+# All languages: https://huggingface.co/collections/gradium/phonon
+```
+
+`#tts #arabic #on-device #local #voice #voice-cloning #multilingual #non-commercial`
 
 ### Design & Animation
 
@@ -1342,6 +1380,36 @@ git clone https://github.com/meta/astryx
 
 `#design-system #components #ui #react #meta #agent-ready`
 
+<a id="t171"></a>
+#### #171 · Open Bot Avatar — 🗃️ Git Repo
+
+A JSON spec + renderer for interactive, animated SVG avatars for AI agents and bots. MIT, 157 ⭐
+
+🔗 https://github.com/DominikScholz/open-bot-avatar  
+
+```bash
+git clone https://github.com/DominikScholz/open-bot-avatar
+# See repo README for setup
+# Demo: https://dominikscholz.github.io/open-bot-avatar/
+```
+
+`#avatar #agent #animation #svg #json #bot`
+
+<a id="t174"></a>
+#### #174 · PoseWear — 🗃️ Git Repo
+
+Pose, outfit & portrait reference library with bilingual (EN/中文) prompts and in-browser AI virtual try-on (Gemini, GPT-Image, Seedream). PWA, MIT, 343 ⭐
+
+🔗 https://github.com/atuizz/posewear  
+
+```bash
+# Web app: https://posewear.pages.dev
+git clone https://github.com/atuizz/posewear
+# See repo README for setup
+```
+
+`#pose-reference #fashion #virtual-try-on #prompt #image #ai-generation`
+
 ### Video Analysis
 
 <a id="t23"></a>
@@ -1497,6 +1565,20 @@ npx skills add lemomo-ai/lemo-opuscar
 ```
 
 `#video #short-film #motion-graphics #threejs #ffmpeg #claude-code #skill #launch`
+
+<a id="t176"></a>
+#### #176 · motlab — ⚡ Skill
+
+Video as code — canvas scenes rendered with WebCodecs in headless Chrome, a review viewer, and agent skills that build the video from your reference clips/images. Good for promo & motion-graphics videos. MIT, 107 ⭐
+
+🔗 https://github.com/staryone/motlab  
+
+```bash
+git clone https://github.com/staryone/motlab
+# See repo README for setup
+```
+
+`#video #motion-graphics #canvas #webcodecs #claude-code #skill #launch`
 
 ### Marketing
 
@@ -1876,6 +1958,20 @@ git clone https://github.com/GoogleChrome/modern-web-guidance
 
 `#web #best-practice #frontend #chrome #google #official`
 
+<a id="t177"></a>
+#### #177 · rust-anything — ⚡ Skill
+
+Rewrite your app in Rust one piece at a time, checked against the original's recorded behavior at every step. Works on CLIs, HTTP servers and libraries in TypeScript, Python, C, Go, Ruby, Java. Agent skills + MCP for Claude Code/Codex. MIT, 412 ⭐
+
+🔗 https://github.com/erkamyaman/rust-anything  
+
+```bash
+npx rust-anything
+# npm: https://www.npmjs.com/package/rust-anything
+```
+
+`#rust #migration #rewrite #performance #claude-code #codex #mcp`
+
 ### Dev Tools
 
 <a id="t34"></a>
@@ -2223,6 +2319,48 @@ git clone https://github.com/nexu-io/opengame
 ```
 
 `#gamedev #mini-games #threejs #claude-code #mcp #agent`
+
+<a id="t169"></a>
+#### #169 · Reverse API Engineer ⚠️ — 🗃️ Git Repo
+
+⚠️ Check each site's terms before using its private API. Turns any website into a typed API client (10 languages): drive a browser, it captures the HAR traffic, your agent writes the client. Works with Claude Code, Cursor, Copilot, OpenCode. Runs locally, MIT
+
+🔗 https://github.com/kalil0321/reverse-api-engineer  
+
+```bash
+uv tool install reverse-api-engineer
+# Docs: https://reverseapi.dev/docs/
+```
+
+`#api #reverse-engineering #har #scraping #claude-code #typed-client #local`
+
+<a id="t172"></a>
+#### #172 · MCP SuperAssistant-G ⚠️ — 🔌 MCP
+
+⚠️ Drives the Gemini web app through a browser extension — may conflict with Google's ToS. Turns Gemini Web & Google AI Studio into a local coding agent via MCP: read/edit local projects, run commands, auto-loop tool calls. GPL-3.0, 893 ⭐
+
+🔗 https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G  
+
+```bash
+git clone https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G
+# See repo README for setup
+```
+
+`#mcp #gemini #chrome-extension #coding-agent #mcp-client #browser`
+
+<a id="t175"></a>
+#### #175 · SpriteCast — ⚡ Skill
+
+Claude Code plugin that draws game sprites at your game's exact camera angle in your art style — props, 8-direction walking characters, characters seated on your own furniture (3D-guided). Isometric-friendly. MIT, 308 ⭐
+
+🔗 https://github.com/Sunghwan0112/spritecast  
+
+```bash
+git clone https://github.com/Sunghwan0112/spritecast
+# See repo README for setup
+```
+
+`#gamedev #sprites #sprite-sheet #isometric #pixel-art #claude-code #plugin`
 
 ### Mobile Dev
 
@@ -2772,6 +2910,19 @@ git clone https://github.com/kavex/gamedev-resources
 
 `#skill #prompt #library #claude #opus #video #paid`
 
+<a id="t173"></a>
+#### #173 · DevPik Open Source Picks — 🗃️ Git Repo
+
+Website with plain-English write-ups of notable GitHub repos — what each does, how to install it, and whether it's worth your time. Same site has 50+ free dev tools (JSON formatter, regex tester…)
+
+🔗 https://www.devpik.com/open-source  
+
+```bash
+# Website — browse at https://www.devpik.com/open-source
+```
+
+`#collection #open-source #reviews #directory #free`
+
 ### Writing & Quality
 
 <a id="t12"></a>
@@ -2789,4 +2940,4 @@ npx skills add hardikpandya/stop-slop
 
 ---
 
-*167 tools total · generated from tools.json*
+*177 tools total · generated from tools.json*
